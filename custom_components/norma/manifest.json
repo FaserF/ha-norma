@@ -1,6 +1,9 @@
 {
   "domain": "norma",
   "name": "Norma Offers & Coupons",
+  "categories": [
+    "productivity_information.shopping_groceries"
+  ],
   "codeowners": [
     "@FaserF"
   ],
@@ -8,10 +11,10 @@
   "documentation": "https://github.com/FaserF/ha-norma",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-norma/issues",
+  "quality_scale": "platinum",
   "requirements": [
     "curl_cffi>=0.7.0",
     "qrcode[pil]>=7.4.0"
   ],
-  "version": "1.0.2-dev0",
-  "quality_scale": "platinum"
+  "version": "1.0.2-dev0"
 }

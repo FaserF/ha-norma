@@ -8,5 +8,6 @@
     "FR"
   ],
   "zip_release": true,
-  "filename": "norma.zip"
+  "filename": "norma.zip",
+  "homeassistant": "2026.12.0"
 }

@@ -2,10 +2,12 @@
   <h1>NORMA Offers & Coupons (for Home Assistant) 🛒</h1>
   <p><strong>A secure, robust Home Assistant integration that fetches weekly offers, discounts, and optional user digital coupons for your local NORMA store directly from NORMA endpoints.</strong></p>
 
-  [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
+<!-- ha-marketplace:exclude-start -->
+  [![Home Assistant Marketplace (fka HACS) Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
   [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-norma/latest/norma.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-norma/releases)
   [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-norma?style=for-the-badge)](https://github.com/FaserF/ha-norma/releases)
   [![License](https://img.shields.io/github/license/FaserF/ha-norma?style=for-the-badge)](LICENSE)
+<!-- ha-marketplace:exclude-end -->
 </div>
 
 ---
@@ -84,13 +86,14 @@ It groups all sensors under a single NORMA store device and implements advanced 
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Lokales Zigbee2MQTT, ZHA & Matter-over-Thread Funknetz | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-zigbee) |
 
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### HACS (Recommended)
+### Home Assistant Marketplace (fka HACS) (Recommended)
 
 This integration is fully compatible with [HACS](https://hacs.xyz/).
 
-1. Open HACS in Home Assistant.
+1. Open Home Assistant Marketplace (fka HACS) in Home Assistant.
 2. Click on the three dots in the top right corner and select **Custom repositories**.
 3. Add `FaserF/ha-norma` with category **Integration**.
 4. Search for "NORMA Offers & Coupons".
@@ -103,6 +106,7 @@ This integration is fully compatible with [HACS](https://hacs.xyz/).
 1. Download the latest release zip file.
 2. Extract the `custom_components/norma` folder into your Home Assistant's `custom_components` directory.
 3. Restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
