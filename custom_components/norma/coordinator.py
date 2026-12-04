@@ -10,6 +10,7 @@ Anti-ban strategies (ported from ha-rewe):
 from __future__ import annotations
 
 import asyncio
+import inspect
 import logging
 import random
 from datetime import datetime, timedelta
@@ -44,6 +45,24 @@ from .const import (
 )
 
 _LOGGER = logging.getLogger(__name__)
+
+_SUPPORTS_ISSUE_CONFIG_ENTRY_ID = (
+    "config_entry_id" in inspect.signature(ir.async_create_issue).parameters
+)
+
+
+def _async_create_issue(
+    hass: HomeAssistant,
+    domain: str,
+    issue_id: str,
+    *,
+    config_entry_id: str | None = None,
+    **kwargs: Any,
+) -> None:
+    """Create a repair issue compatible with HA versions before and after 2026.12."""
+    if _SUPPORTS_ISSUE_CONFIG_ENTRY_ID and config_entry_id is not None:
+        kwargs["config_entry_id"] = config_entry_id
+    ir.async_create_issue(hass, domain, issue_id, **kwargs)
 
 
 class NormaDataUpdateCoordinator(DataUpdateCoordinator):
@@ -257,7 +276,7 @@ class NormaDataUpdateCoordinator(DataUpdateCoordinator):
                 and (dt_util.now() - self._last_success) > timedelta(hours=24)
                 and not self._issue_created
             ):
-                ir.async_create_issue(
+                _async_create_issue(
                     self.hass,
                     DOMAIN,
                     ISSUE_ID_CONNECTION,
