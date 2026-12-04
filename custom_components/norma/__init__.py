@@ -29,12 +29,15 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     coordinator = NormaDataUpdateCoordinator(hass, entry)
     await coordinator.async_load_cache()
 
-    await coordinator.async_config_entry_first_refresh()
-
     domain_data = hass.data.setdefault(DOMAIN, {})
     domain_data[entry.entry_id] = coordinator
 
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    entry.async_create_background_task(
+        hass,
+        coordinator.async_refresh(),
+        f"{DOMAIN}_first_refresh_{entry.entry_id}",
+    )
 
     # Remove orphaned account device when credentials were cleared (logout)
     if not coordinator.has_account:
