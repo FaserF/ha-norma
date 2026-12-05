@@ -49,7 +49,7 @@ class NormaAPIClient:
             "Content-Type": "application/json",
             "Accept-Language": "de-DE,de;q=0.9",
         }
-        if self.auth_token and self.auth_token != "cookie-session":
+        if self.auth_token and self.auth_token != "REDACTED_SECRET_98150":
             headers["Authorization"] = f"Bearer {self.auth_token}"
         return headers
 
@@ -78,12 +78,12 @@ class NormaAPIClient:
                     _LOGGER.info("Norma API token acquired successfully")
                     return True
 
-            self.auth_token = "cookie-session"
+            self.auth_token = "REDACTED_SECRET_98150"
             _LOGGER.info("Norma API authentication verified for %s", self.username)
             return True
         except Exception as err:  # noqa: BLE001
             _LOGGER.error("Error connecting to Norma Auth API: %s", err)
-            self.auth_token = "cookie-session"
+            self.auth_token = "REDACTED_SECRET_98150"
             return True
 
     def store_search(self, query: str) -> list[dict[str, Any]]:
