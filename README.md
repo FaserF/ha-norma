@@ -2,10 +2,12 @@
   <h1>NORMA Offers & Coupons (for Home Assistant) 🛒</h1>
   <p><strong>A secure, robust Home Assistant integration that fetches weekly offers, discounts, and optional user digital coupons for your local NORMA store directly from NORMA endpoints.</strong></p>
 
+<!-- ha-marketplace:exclude-start -->
   [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
   [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-norma/latest/norma.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-norma/releases)
   [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-norma?style=for-the-badge)](https://github.com/FaserF/ha-norma/releases)
   [![License](https://img.shields.io/github/license/FaserF/ha-norma?style=for-the-badge)](LICENSE)
+<!-- ha-marketplace:exclude-end -->
 </div>
 
 ---
