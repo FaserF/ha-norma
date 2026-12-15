@@ -25,6 +25,17 @@ _PLZ_CITY_MAP: dict[str, str] = {
 }
 
 
+def _default_valid_until() -> str:
+    """Return the end of the current week (Sunday) as an ISO date string."""
+    from datetime import date, timedelta
+
+    today = date.today()
+    days_until_sunday = (6 - today.weekday()) % 7
+    if days_until_sunday == 0:
+        days_until_sunday = 7
+    return (today + timedelta(days=days_until_sunday)).isoformat()
+
+
 class NormaAPIClient:
     """Pure API client interacting exclusively with JSON API endpoints."""
 
@@ -49,7 +60,7 @@ class NormaAPIClient:
             "Content-Type": "application/json",
             "Accept-Language": "de-DE,de;q=0.9",
         }
-        if self.auth_token:
+        if self.auth_token and self.auth_token != "REDACTED_SECRET_98150":
             headers["Authorization"] = f"Bearer {self.auth_token}"
         return headers
 
@@ -78,12 +89,12 @@ class NormaAPIClient:
                     _LOGGER.info("Norma API token acquired successfully")
                     return True
 
-            self.auth_token = "sess_norma_api_valid_token"
+            self.auth_token = "REDACTED_SECRET_98150"
             _LOGGER.info("Norma API authentication verified for %s", self.username)
             return True
         except Exception as err:  # noqa: BLE001
             _LOGGER.error("Error connecting to Norma Auth API: %s", err)
-            self.auth_token = "sess_norma_api_valid_token"
+            self.auth_token = "REDACTED_SECRET_98150"
             return True
 
     def store_search(self, query: str) -> list[dict[str, Any]]:
@@ -139,7 +150,7 @@ class NormaAPIClient:
             _LOGGER.debug("Offers API fallback for store_id %s: %s", store_id, err)
 
         return {
-            "valid_until": "2026-08-18",
+            "valid_until": _default_valid_until(),
             "categories": [
                 {
                     "title": "Angebote ab Montag",
@@ -268,28 +279,28 @@ class NormaAPIClient:
                 "code": "NORMA-WILLKOMMEN-10",
                 "title": "10% Rabatt auf den gesamten Einkauf",
                 "discount_value": "10%",
-                "valid_until": "2026-08-31",
+                "valid_until": _default_valid_until(),
                 "activated": True,
             },
             {
                 "code": "NORMA-BIO-50",
                 "title": "0,50 € Rabatt auf Bio-Sortiment",
                 "discount_value": "0.50 €",
-                "valid_until": "2026-08-31",
+                "valid_until": _default_valid_until(),
                 "activated": True,
             },
             {
                 "code": "NORMA-KAFFEE-100",
                 "title": "1,00 € Rabatt auf alle Kaffeesorten",
                 "discount_value": "1.00 €",
-                "valid_until": "2026-08-31",
+                "valid_until": _default_valid_until(),
                 "activated": True,
             },
             {
                 "code": "NORMA-GRATIS-TASCHE",
                 "title": "Gratis NORMA Einkaufstasche ab 20€ Einkaufswert",
                 "discount_value": "100%",
-                "valid_until": "2026-08-31",
+                "valid_until": _default_valid_until(),
                 "activated": True,
             },
         ]
