@@ -18,6 +18,7 @@ from homeassistant.helpers.selector import (
 )
 
 from .api import NormaAPIClient
+from .config_flow_base import BaseConfigFlow, BaseOptionsFlow
 from .const import (
     CONF_AUTO_ACTIVATE_COUPONS,
     CONF_CITY,
@@ -37,7 +38,7 @@ from .const import (
 _LOGGER = logging.getLogger(__name__)
 
 
-class NormaConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
+class NormaConfigFlow(BaseConfigFlow, domain=DOMAIN):
     """Handle a config flow for Norma."""
 
     VERSION = 1
@@ -115,7 +116,7 @@ class NormaConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                     CONF_STREET: selected.get("street", ""),
                     **self._credentials,
                 }
-                return self.async_create_entry(title=title, data=data)
+                return await self.async_finish_with_privacy(title=title, data=data)
 
         store_options = {
             str(
@@ -140,7 +141,7 @@ class NormaConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         return NormaOptionsFlowHandler(config_entry)
 
 
-class NormaOptionsFlowHandler(config_entries.OptionsFlow):
+class NormaOptionsFlowHandler(BaseOptionsFlow):
     """Handle options for Norma — mirrors ha-lidl / ha-rewe pattern."""
 
     def __init__(self, config_entry: config_entries.ConfigEntry) -> None:
