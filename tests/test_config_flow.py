@@ -69,6 +69,10 @@ async def test_flow_user_search_and_select_store(hass: HomeAssistant) -> None:
             result_stores["flow_id"],
             {CONF_STORE_ID: "norma_123"},
         )
+        if result_entry.get("step_id") == "privacy":
+            result_entry = await hass.config_entries.flow.async_configure(
+                result_entry["flow_id"], {"privacy_accepted": True}
+            )
         assert result_entry["type"] == data_entry_flow.FlowResultType.CREATE_ENTRY
         assert result_entry["data"][CONF_STORE_ID] == "norma_123"
         assert result_entry["data"][CONF_USERNAME] == "seitzf1@yahoo.de"
