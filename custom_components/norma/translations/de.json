@@ -35,6 +35,9 @@
     },
     "abort": {
       "already_configured": "Diese NORMA Filiale ist bereits eingerichtet."
+    },
+    "progress": {
+      "connecting": "Verbindung wird hergestellt und Konfiguration wird geprüft..."
     }
   },
   "options": {
