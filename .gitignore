@@ -67,3 +67,5 @@ custom_components/norma/certs/
 scratch/
 temp/
 *.apk
+node_modules/
+frontend/node_modules/
