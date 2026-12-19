@@ -1,15 +1,41 @@
-<div align="center">
-  <h1>NORMA Offers & Coupons (for Home Assistant) 🛒</h1>
-  <p><strong>A secure, robust Home Assistant integration that fetches weekly offers, discounts, and optional user digital coupons for your local NORMA store directly from NORMA endpoints.</strong></p>
+<!-- readme:header-start -->
+<!-- ha-marketplace:exclude-start -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=Norma%20Offers%20%26%20Coupons&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=%F0%9F%9B%92%20Home%20Assistant%20custom%20integration%20for%20NORMA%20weekly%20offers%2C%20discounts%2C%20digital%20coupons...&descAlignY=68&descSize=18" alt="Norma Offers & Coupons Banner" width="100%">
+</p>
+<!-- ha-marketplace:exclude-end -->
+
+# Norma Offers & Coupons
 
 <!-- ha-marketplace:exclude-start -->
-  [![Home Assistant Marketplace (fka HACS) Custom](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://hacs.xyz)
-  [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-norma/latest/norma.zip?label=Downloads%20(Current%20release)&style=for-the-badge)](https://github.com/FaserF/ha-norma/releases)
-  [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-norma?style=for-the-badge)](https://github.com/FaserF/ha-norma/releases)
-  [![License](https://img.shields.io/github/license/FaserF/ha-norma?style=for-the-badge)](LICENSE)
+[![CI](https://github.com/FaserF/ha-norma/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-norma/actions/workflows/ci.yml)
+[![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-norma/latest/norma.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-norma/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-norma?style=flat-square)](https://github.com/FaserF/ha-norma/releases)
+[![License](https://img.shields.io/github/license/FaserF/ha-norma.svg?style=flat-square)](LICENSE)
+[![Home Assistant Marketplace (fka HACS)](https://img.shields.io/badge/HA-Marketplace-blue.svg?style=flat-square)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=FaserF/ha-norma&category=integration)
+[![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=norma)
+[![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/ha-norma/)
 <!-- ha-marketplace:exclude-end -->
-</div>
 
+🛒 Home Assistant custom integration for NORMA weekly offers, discounts, digital coupons, and store details. Includes loyalty QR code generator and optional auto-activation.
+
+## 🧭 Quick Links
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| [📖 Docs](https://faserf.github.io/ha-norma/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-norma/issues) |
+| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+<!-- readme:header-end -->
+
+<!-- readme:docs-start -->
+## 📖 Documentation & Guides
+
+> Browse the interactive documentation UI at **[https://faserf.github.io/ha-norma/](https://faserf.github.io/ha-norma/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+
+[🛡️ Security](https://faserf.github.io/ha-norma/security/)
+<!-- readme:docs-end -->
+
+<!-- readme:custom-start -->
 ---
 
 ## 🧭 Quick Links
@@ -73,7 +99,6 @@ It groups all sensors under a single NORMA store device and implements advanced 
 <div align="center">
 
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
-[![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
 
 </div>
 
@@ -99,7 +124,6 @@ This integration is fully compatible with [HACS](https://hacs.xyz/).
 4. Search for "NORMA Offers & Coupons".
 5. Install and restart Home Assistant.
 
-[![Open HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=FaserF&repository=ha-norma&category=integration)
 
 ### Manual Installation
 
@@ -127,3 +151,53 @@ You can customize the update interval:
 ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+<!-- readme:custom-end -->
+
+<!-- readme:install-start -->
+<!-- ha-marketplace:exclude-start -->
+## 📦 Installation
+
+### Home Assistant Marketplace (fka HACS) (Recommended)
+
+1. Open **Home Assistant Marketplace** (or **HACS**) in Home Assistant.
+2. Search for **ha-norma** (or add `https://github.com/FaserF/ha-norma` as a custom repository).
+3. Download the integration and restart Home Assistant.
+4. Add the integration via **Settings → Devices & Services → Add Integration** (`norma`).
+
+> 💡 **Browse all FaserF Home Assistant integrations & add-ons:** [https://fabiseitz.de/ha](https://fabiseitz.de/ha)
+
+<!-- ha-marketplace:exclude-end -->
+<!-- readme:install-end -->
+
+<!-- readme:support-start -->
+## ❤️ Support This Project
+
+> I maintain this project in my **free time** — bug hunting, new features, and testing on real hardware. Every donation helps keep open-source projects independent and 100% free.
+
+<div align="center">
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
+[![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
+
+</div>
+
+More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
+<!-- readme:support-end -->
+
+<!-- readme:footer-start -->
+## 🤖 Autonomous Agent Commands
+
+Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
+
+- `@faserf-hermes-agent review` — Request an on-demand automated code review.
+- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
+- `@faserf-hermes-agent help` — Display supported commands and capabilities.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/ha-norma/issues).
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).
+<!-- readme:footer-end -->

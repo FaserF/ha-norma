@@ -11,7 +11,7 @@
   "connectivity": [
     "cloud"
   ],
-  "documentation": "https://github.com/FaserF/ha-norma",
+  "documentation": "https://faserf.github.io/ha-norma/",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-norma/issues",
   "quality_scale": "platinum",
