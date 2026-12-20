@@ -11,6 +11,10 @@
   "connectivity": [
     "cloud"
   ],
+  "dependencies": [
+    "http",
+    "panel_custom"
+  ],
   "documentation": "https://faserf.github.io/ha-norma/",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/FaserF/ha-norma/issues",
@@ -20,9 +24,5 @@
     "qrcode[pil]>=7.4.0",
     "faserf-ha-templates@https://github.com/FaserF/repo-template/releases/download/v2.4.0/faserf_ha_templates-2.4.0-py3-none-any.whl"
   ],
-  "version": "1.0.2-dev0",
-  "dependencies": [
-    "http",
-    "panel_custom"
-  ]
+  "version": "1.0.2-dev0"
 }
