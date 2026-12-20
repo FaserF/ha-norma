@@ -21,8 +21,7 @@
   "quality_scale": "platinum",
   "requirements": [
     "curl_cffi>=0.7.0",
-    "qrcode[pil]>=7.4.0",
-    "faserf-ha-templates@https://github.com/FaserF/repo-template/releases/download/v2.4.0/faserf_ha_templates-2.4.0-py3-none-any.whl"
+    "qrcode[pil]>=7.4.0"
   ],
   "version": "1.0.2-dev0"
 }
