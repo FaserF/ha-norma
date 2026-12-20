@@ -32,7 +32,7 @@
 
 > Browse the interactive documentation UI at **[https://faserf.github.io/ha-norma/](https://faserf.github.io/ha-norma/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
 
-[🛡️ Security](https://faserf.github.io/ha-norma/security/)
+[📦 Installation](https://faserf.github.io/ha-norma/installation/) · [⚙️ Configuration](https://faserf.github.io/ha-norma/configuration/) · [✨ Features](https://faserf.github.io/ha-norma/features/) · [📋 Changelog](https://faserf.github.io/ha-norma/changelog/) · [🛡️ Security](https://faserf.github.io/ha-norma/security/)
 <!-- readme:docs-end -->
 
 <!-- readme:custom-start -->
