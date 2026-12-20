@@ -1,1 +1,56 @@
-{}
+site:
+  title: Norma
+  description: Home Assistant custom integration for NORMA weekly offers, discounts, digital coupons, and loyalty QR code.
+eco: ha
+branch: main
+type: ha-integration
+theme:
+  default_mode: auto
+hero:
+  title: Norma Offers & Coupons
+  tagline: Weekly NORMA offers, product filter sensors, digital coupons, and a checkout-ready loyalty QR code inside Home Assistant.
+  badges:
+    - type: version
+    - type: hacs
+    - type: license
+  actions:
+    - text: Installation
+      link: /ha-norma/installation/
+      variant: primary
+    - text: Features
+      link: /ha-norma/features/
+      variant: secondary
+    - text: Changelog
+      link: /ha-norma/changelog/
+      variant: minimal
+features:
+  - title: Weekly Offers
+    body: Fetches structured weekly offers, prices, base prices, validity dates, categories, and product images via curl_cffi browser impersonation.
+  - title: Product Filters
+    body: Create dedicated filter sensors for specific search terms to track matching NORMA offers automatically.
+  - title: Digital Coupons
+    body: Optional NORMA account login tracks available and activated coupons, with manual and optional automatic activation.
+  - title: Loyalty QR & Panel
+    body: Generates a scannable loyalty card QR code image entity and includes a Home Assistant custom panel built with @faserf/ha-ui.
+quick_links:
+  - label: Installation
+    href: /ha-norma/installation/
+  - label: Configuration
+    href: /ha-norma/configuration/
+  - label: Features
+    href: /ha-norma/features/
+  - label: Changelog
+    href: /ha-norma/changelog/
+  - label: Security
+    href: /ha-norma/security/
+content:
+  docs_dir: docs
+  include_root_files:
+    changelog: false
+    security: true
+  sidebar_order:
+    - installation
+    - configuration
+    - features
+    - changelog
+    - security

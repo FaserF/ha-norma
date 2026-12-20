@@ -5,5 +5,10 @@ export default defineConfig({
   plugins: [haRepoMetaPlugin()],
   test: {
     environment: "happy-dom",
+    server: {
+      deps: {
+        inline: ["@faserf/ha-ui", "@faserf/ui-core"],
+      },
+    },
   },
 });
