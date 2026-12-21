@@ -325,7 +325,7 @@ var le = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "documentation-guides",
 			title: "📖 Documentation & Guides",
-			html: "<p>&gt; Browse the interactive documentation UI at <strong><a href=\"https://faserf.github.io/ha-norma/\" target=\"_blank\" rel=\"noopener noreferrer\">https://faserf.github.io/ha-norma/</a></strong> — featuring full-text search, dark/light mode, configuration guides, and FAQ.</p>\n<p><a href=\"https://faserf.github.io/ha-norma/security/\" target=\"_blank\" rel=\"noopener noreferrer\">🛡️ Security</a></p>\n<p>---</p>"
+			html: "<p>&gt; Browse the interactive documentation UI at <strong><a href=\"https://faserf.github.io/ha-norma/\" target=\"_blank\" rel=\"noopener noreferrer\">https://faserf.github.io/ha-norma/</a></strong> — featuring full-text search, dark/light mode, configuration guides, and FAQ.</p>\n<p><a href=\"https://faserf.github.io/ha-norma/installation/\" target=\"_blank\" rel=\"noopener noreferrer\">📦 Installation</a> · <a href=\"https://faserf.github.io/ha-norma/configuration/\" target=\"_blank\" rel=\"noopener noreferrer\">⚙️ Configuration</a> · <a href=\"https://faserf.github.io/ha-norma/features/\" target=\"_blank\" rel=\"noopener noreferrer\">✨ Features</a> · <a href=\"https://faserf.github.io/ha-norma/changelog/\" target=\"_blank\" rel=\"noopener noreferrer\">📋 Changelog</a> · <a href=\"https://faserf.github.io/ha-norma/security/\" target=\"_blank\" rel=\"noopener noreferrer\">🛡️ Security</a></p>\n<p>---</p>"
 		},
 		{
 			id: "quick-links",
