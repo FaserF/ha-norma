@@ -36,15 +36,6 @@
 <!-- readme:docs-end -->
 
 <!-- readme:custom-start -->
----
-
-## 🧭 Quick Links
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [✨ Features](#-features) | [📦 Installation](#-installation) | [⚙️ Configuration](#️-configuration) | [🛠️ Options](#️-options-flow) |
-| [🧑‍💻 Development](#-development) | [💖 Credits](#-credits--acknowledgements) | [📄 License](#-license) | |
-
 ### Why use this integration?
 
 Instead of scraping HTML or using broken workarounds, this integration connects to NORMA endpoints using `curl_cffi` for realistic browser impersonation. It fetches structured weekly offers data, valid dates, and optionally authenticates with your user account to track active coupons.
@@ -88,49 +79,12 @@ It groups all sensors under a single NORMA store device and implements advanced 
 - **🔍 Diagnostic Downloads**:
   - Full support for Home Assistant UI Diagnostics. Redacts credentials, tokens, and cookies automatically.
 
-## ❤️ Support This Project
-
-> I maintain this integration in my **free time alongside my regular job**.
->
-> **This project is and will always remain 100% free.**
->
-> Donations are completely voluntary — but they help me stay motivated and dedicate more time to maintaining open-source tools!
-
-<div align="center">
-
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
-
-</div>
-
----
-
 ## 🔌 Recommended Hardware & Ecosystem Links
 
 | Device / Service | Integration Use Case | Link |
 | :--- | :--- | :--- |
 | **Home Assistant Green & Offizielle Smart-Home-Hardware** | Empfohlene Hardware-Basis für lokale Home Assistant Integrationen | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-hardware) |
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Lokales Zigbee2MQTT, ZHA & Matter-over-Thread Funknetz | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-zigbee) |
-
-<!-- ha-marketplace:exclude-start -->
-## 📦 Installation
-
-### Home Assistant Marketplace (fka HACS) (Recommended)
-
-This integration is fully compatible with [HACS](https://hacs.xyz/).
-
-1. Open Home Assistant Marketplace (fka HACS) in Home Assistant.
-2. Click on the three dots in the top right corner and select **Custom repositories**.
-3. Add `FaserF/ha-norma` with category **Integration**.
-4. Search for "NORMA Offers & Coupons".
-5. Install and restart Home Assistant.
-
-
-### Manual Installation
-
-1. Download the latest release zip file.
-2. Extract the `custom_components/norma` folder into your Home Assistant's `custom_components` directory.
-3. Restart Home Assistant.
-<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Configuration
 
@@ -147,10 +101,6 @@ You can customize the update interval:
 1. Go to **Settings > Devices & Services**.
 2. Find **NORMA Offers & Coupons** and click **Configure**.
 3. Set the **Update Interval** in hours (default is 24 hours, minimum is 12 hours).
-
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 <!-- readme:custom-end -->
 
 <!-- readme:install-start -->
